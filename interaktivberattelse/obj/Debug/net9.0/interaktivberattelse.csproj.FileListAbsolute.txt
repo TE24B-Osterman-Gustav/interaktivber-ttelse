@@ -1,0 +1,14 @@
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\interaktivberattelse.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\interaktivberattelse.AssemblyInfoInputs.cache
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\interaktivberattelse.AssemblyInfo.cs
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\interaktivberattelse.csproj.CoreCompileInputs.cache
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\bin\Debug\net9.0\interaktivberattelse.exe
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\bin\Debug\net9.0\interaktivberattelse.deps.json
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\bin\Debug\net9.0\interaktivberattelse.runtimeconfig.json
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\bin\Debug\net9.0\interaktivberattelse.dll
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\bin\Debug\net9.0\interaktivberattelse.pdb
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\interaktivberattelse.dll
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\refint\interaktivberattelse.dll
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\interaktivberattelse.pdb
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\interaktivberattelse.genruntimeconfig.cache
+C:\Users\gustav.osterman\Desktop\interaktivberättelse\interaktivberattelse\obj\Debug\net9.0\ref\interaktivberattelse.dll
